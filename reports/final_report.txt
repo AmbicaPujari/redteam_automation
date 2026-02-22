@@ -1,0 +1,7 @@
+RED TEAM AUTOMATION REPORT
+===========================
+Target: scanme.nmap.org
+Nmap Report: reports/nmap_scanme.nmap.org.txt
+Whois Report: reports/whois_scanme.nmap.org.txt
+Nikto Report: reports/nikto_scanme.nmap.org.txt
+Execution Time: 20335.49 seconds

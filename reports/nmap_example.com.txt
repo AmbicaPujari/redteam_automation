@@ -1,0 +1,21 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-02-22 10:01 IST
+Stats: 0:00:34 elapsed; 0 hosts completed (1 up), 1 undergoing Script Scan
+NSE Timing: About 99.44% done; ETC: 10:02 (0:00:00 remaining)
+Stats: 0:00:34 elapsed; 0 hosts completed (1 up), 1 undergoing Script Scan
+NSE Timing: About 99.44% done; ETC: 10:02 (0:00:00 remaining)
+Stats: 0:00:34 elapsed; 0 hosts completed (1 up), 1 undergoing Script Scan
+NSE Timing: About 99.44% done; ETC: 10:02 (0:00:00 remaining)
+Stats: 0:00:34 elapsed; 0 hosts completed (1 up), 1 undergoing Script Scan
+NSE Timing: About 99.44% done; ETC: 10:02 (0:00:00 remaining)
+Nmap scan report for example.com (104.18.26.120)
+Host is up (0.014s latency).
+Other addresses for example.com (not scanned): 104.18.27.120 2606:4700::6812:1a78 2606:4700::6812:1b78
+Not shown: 996 filtered tcp ports (no-response)
+PORT     STATE SERVICE  VERSION
+80/tcp   open  http     Cloudflare http proxy
+443/tcp  open  ssl/http Cloudflare http proxy
+8080/tcp open  http     Cloudflare http proxy
+8443/tcp open  ssl/http Cloudflare http proxy
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 46.22 seconds
